@@ -25,7 +25,7 @@ I build web, backend and mobile software, test it for security weaknesses, and I
 ### Find me
 
 - 🌐 Portfolio: https://pawan-kunwar-ict.github.io/portfolio/
-- 💼 LinkedIn: https://www.linkedin.com/in/pawan-kunwar-8abb98382
+- 💼 LinkedIn: https://www.linkedin.com/in/pawan-kunwar
 - ✉️ pawankunwar503@gmail.com
 
 I'm looking for software development and IT security roles in Finland.
