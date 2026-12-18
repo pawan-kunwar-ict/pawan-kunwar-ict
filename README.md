@@ -24,7 +24,7 @@ I build web, backend and mobile software, test it for security weaknesses, and I
 
 ### Find me
 
-- 🌐 Portfolio: https://claude.ai/artifact/6bDYkKepSYoyjyH7jZtNsS
+- 🌐 Portfolio: https://pawan-kunwar-ict.github.io/portfolio/
 - 💼 LinkedIn: https://www.linkedin.com/in/pawan-kunwar-8abb98382
 - ✉️ pawankunwar503@gmail.com
 
